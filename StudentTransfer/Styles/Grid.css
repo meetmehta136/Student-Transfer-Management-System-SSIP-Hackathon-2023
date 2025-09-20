@@ -1,0 +1,20 @@
+﻿body {
+}
+.Grid
+{
+    margin:5%;
+    width:90%;
+    
+    }
+.Grid th
+{
+    
+    font-size:15px;
+    text-align:center;
+    
+    }
+.Grid tr
+{
+   padding-left:5px;
+   font-size:15px;
+   }

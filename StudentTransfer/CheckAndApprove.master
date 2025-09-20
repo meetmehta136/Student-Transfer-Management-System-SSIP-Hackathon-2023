@@ -1,0 +1,46 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="CheckAndApprove.master.cs" Inherits="CheckAndApprove" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title></title>
+    <meta name="viewport" content=" width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="bootstrap/bootstrap.min.css" rel="stylesheet" type="text/css" />
+    <link href="Styles/M2.css" rel="stylesheet" type="text/css" />
+    <asp:ContentPlaceHolder id="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+    
+    <div class="head">
+    <div class="mg">
+        <img class="simg" src="img/download.png" />
+        <img class="cimg" src="img/th.jpeg" />
+        <img id="cimg" src="img/th.jpeg" />
+        <img class="simg" src="img/G20.png" />
+        </div>
+        <div class="heading">
+                <b>College Student Transfer Application</b>
+       </div>
+     
+    </div>
+    
+    <div class="navbar">
+    <a class="bg-secondary" href="HOD.aspx" style="color:White;">Students Data</a>
+    <a class="bg-secondary" href="Requests.aspx" style="color:White;">Students Requests</a>
+    <a class="bg-success" href="Approve.aspx"  style="color:White;">Approved Requests</a>
+    <a class="bg-danger" href="Rejected.aspx"  style="color:White;">Rejected Requests</a>
+
+    </div>
+    <div class="body">
+        <asp:ContentPlaceHolder id="ContentPlaceHolder1" runat="server">
+        
+        </asp:ContentPlaceHolder>
+    </div>
+    </form>
+</body>
+</html>

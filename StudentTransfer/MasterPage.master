@@ -1,0 +1,93 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="MasterPage.master.cs" Inherits="MasterPage" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title></title>
+    <meta name="viewport" content=" width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="bootstrap/bootstrap.min.css" rel="stylesheet" type="text/css" />
+    <link href="Styles/StyleSheet.css" rel="stylesheet" type="text/css" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+    <div class="mg">
+        <div class="head">
+            <img class="simg" src="img/download.png" />
+            <img class="cimg" src="img/th.jpeg" />
+            
+            <img id="cimg" src="img/th.jpeg" />
+            <img class="simg" src="img/G20.png" />
+            <input type="checkbox" id="check" />
+            <label for="check" class="icon">
+                <i class='bar' id="bar1"></i><i class='bar' id="bar2"></i><i class='bar' id="bar3">
+                </i>
+            </label>
+            <div class="heading">
+                <b>College Student Transfer Application</b>
+            </div>
+            <div class="navi">
+                <a href="Home.aspx" style="--i: 0; color: White; text-decoration: none;"><i style="font-size: 25px;"
+                    class="fa fa-home"></i></a>
+
+                    <a href="ReqFom.aspx" style="--i: 1; color: White; text-decoration: none;">
+                            Transfer Request</a> 
+                    <a href="EditProfile.aspx" style="--i: 2; color: White; text-decoration: none;">
+                            Edit Profile</a> 
+
+                    <a href="contacts.aspx" style="--i: 3; color: White; text-decoration: none;">
+                            Contact Us</a>
+                    <a href="Login.aspx" style="--i: 4; color: White; text-decoration: none;">
+                            Logout</a> 
+            </div>
+        </div>
+        <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+        </asp:ContentPlaceHolder>
+    </div>
+    <div class="footer">
+        <div class="row">
+            <div class="col-md-3 col-sm-6 text-center">
+                <h4>
+                    Address
+                    <div class="underline">
+                        <span></span>
+                    </div>
+                </h4>
+                <p>
+                    2017 - All Rights Reserved - Official Website of Commissionerate of Technical Education,
+                    Education Department, Government of Gujarat, India</p>
+            </div>
+            <div class="col-md-3 col-sm-6 text-center">
+                <h4>
+                    Contact
+                    <div class="underline">
+                        <span></span>
+                    </div>
+                </h4>
+                <a>Phone : +91-79-232 53546</a> <a>Fax : +91-79-232 53539</a>
+            </div>
+            <div class="col-md-3 col-sm-6 text-center">
+                <h4>
+                    Quick Links<div class="underline">
+                        <span></span>
+                    </div>
+                </h4>
+                <a href="https://dte.gujarat.gov.in/">DTE</a> <a></a>
+            </div>
+            <div class="col-md-3 col-sm-6 text-center">
+                <h4>
+                    Email<div class="underline">
+                        <span></span>
+                    </div>
+                </h4>
+                <a href="dire-dte[at]gujarat[dot]gov[dot]in">dire-dte[at]gujarat[dot]gov[dot]in</a>
+                <a></a>
+            </div>
+        </div>
+    </div>
+    </form>
+</body>
+</html>
